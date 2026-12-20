@@ -3,7 +3,7 @@
 
 package:
   name: r-tidyheatmaps
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b609cdc3785a62e74430fe21b923698acc74f2be13cc3d8e89e7551e2bca1b95
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
